@@ -1,0 +1,16 @@
+# Exported data — contains participant PII, never commit
+*.csv
+results*.csv
+
+# Environment / credentials
+.env
+.env.*
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
